@@ -1,0 +1,1508 @@
+{
+  "run_id": "baseline-good",
+  "model": "mock-good",
+  "dataset": "all_golden",
+  "n": 38,
+  "summary": {
+    "exact_match": {
+      "mean": 0.5789,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "token_f1": {
+      "mean": 0.9828,
+      "median": 1.0,
+      "min": 0.9333,
+      "max": 1.0
+    },
+    "tfidf_cosine": {
+      "mean": 0.9741,
+      "median": 1.0,
+      "min": 0.8897,
+      "max": 1.0
+    },
+    "judge_score": {
+      "mean": 0.9766,
+      "median": 1.0,
+      "min": 0.9097,
+      "max": 1.0
+    }
+  },
+  "by_domain": {
+    "classification": {
+      "n": 16,
+      "exact_match": 1.0,
+      "token_f1": 1.0,
+      "tfidf_cosine": 1.0,
+      "judge_score": 1.0
+    },
+    "summarization": {
+      "n": 10,
+      "exact_match": 0.5,
+      "token_f1": 0.9779,
+      "tfidf_cosine": 0.9645,
+      "judge_score": 0.9692
+    },
+    "support_qa": {
+      "n": 12,
+      "exact_match": 0.0833,
+      "token_f1": 0.9638,
+      "tfidf_cosine": 0.9475,
+      "judge_score": 0.9515
+    }
+  },
+  "failure_taxonomy": {
+    "pass": 38
+  },
+  "guardrail_hit_rate": 0,
+  "mean_latency_ms": 2.01,
+  "total_estimated_cost_usd": 0.0,
+  "rows": [
+    {
+      "id": "cls-01",
+      "domain": "classification",
+      "input": "I was charged twice for my subscription this month",
+      "reference": "billing",
+      "prediction": "billing",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.06,
+      "input_tokens": 24,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-02",
+      "domain": "classification",
+      "input": "The app crashes when I open the settings page",
+      "reference": "technical",
+      "prediction": "technical",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 24,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-03",
+      "domain": "classification",
+      "input": "Please update the email address on my account",
+      "reference": "account",
+      "prediction": "account",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-04",
+      "domain": "classification",
+      "input": "My package has not arrived after two weeks",
+      "reference": "shipping",
+      "prediction": "shipping",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-05",
+      "domain": "classification",
+      "input": "Can I get a refund for the annual plan",
+      "reference": "billing",
+      "prediction": "billing",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 24,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-06",
+      "domain": "classification",
+      "input": "Login fails with a server error every time",
+      "reference": "technical",
+      "prediction": "technical",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-07",
+      "domain": "classification",
+      "input": "I forgot my username and cannot sign in",
+      "reference": "account",
+      "prediction": "account",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-08",
+      "domain": "classification",
+      "input": "The tracking number shows delivered but nothing came",
+      "reference": "shipping",
+      "prediction": "shipping",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-09",
+      "domain": "classification",
+      "input": "Why did my invoice increase this month",
+      "reference": "billing",
+      "prediction": "billing",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 22,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-10",
+      "domain": "classification",
+      "input": "The export button does nothing when clicked",
+      "reference": "technical",
+      "prediction": "technical",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 22,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-11",
+      "domain": "classification",
+      "input": "Delete my account and all personal data",
+      "reference": "account",
+      "prediction": "account",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 22,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-12",
+      "domain": "classification",
+      "input": "Change the delivery address for order nine",
+      "reference": "shipping",
+      "prediction": "shipping",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 22,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-13",
+      "domain": "classification",
+      "input": "My discount code was not applied at checkout",
+      "reference": "billing",
+      "prediction": "billing",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-14",
+      "domain": "classification",
+      "input": "Video playback buffers constantly on wifi",
+      "reference": "technical",
+      "prediction": "technical",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 21,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-15",
+      "domain": "classification",
+      "input": "Add a second user to our team workspace",
+      "reference": "account",
+      "prediction": "account",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "cls-16",
+      "domain": "classification",
+      "input": "The box arrived damaged and items are missing",
+      "reference": "shipping",
+      "prediction": "shipping",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.0,
+      "input_tokens": 23,
+      "output_tokens": 1,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-01",
+      "domain": "summarization",
+      "input": "The city council voted on Tuesday to approve the new library budget after months of debate. The plan adds weekend hours, hires two librarians, and funds a children's reading room, with construction starting next spring.",
+      "reference": "The city council approved a new library budget adding weekend hours, two librarians, and a children's reading room, with construction starting next spring.",
+      "prediction": "The city council approved a new library budget adding weekend hours, two librarians, a children's reading room, with construction starting next spring.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9778,
+        "tfidf_cosine": 0.9612,
+        "judge_score": 0.9677,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.02,
+      "input_tokens": 40,
+      "output_tokens": 22,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-02",
+      "domain": "summarization",
+      "input": "Researchers found that regular walking for thirty minutes a day improved memory scores in older adults over six months. Participants who walked daily also reported better sleep and lower stress than the control group.",
+      "reference": "Walking thirty minutes daily for six months improved memory, sleep, and stress in older adults compared with a control group.",
+      "prediction": "Walking thirty minutes daily for six months improved memory, sleep, and stress in older adults compared with a control group.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 39,
+      "output_tokens": 20,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-03",
+      "domain": "summarization",
+      "input": "The startup announced a new battery that charges in ten minutes and lasts twice as long as current models. Production begins next year, though analysts warn that manufacturing costs remain high.",
+      "reference": "A startup announced a battery that charges in ten minutes and lasts twice as long, with production next year despite high manufacturing costs.",
+      "prediction": "A startup announced a battery that charges in ten minutes and lasts twice long, with production next year despite manufacturing costs.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9545,
+        "tfidf_cosine": 0.9238,
+        "judge_score": 0.9355,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.02,
+      "input_tokens": 36,
+      "output_tokens": 21,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-04",
+      "domain": "summarization",
+      "input": "Heavy rain flooded roads across the county overnight, closing three highways and delaying school openings. Officials expect water to recede by afternoon and advised drivers to avoid low crossings.",
+      "reference": "Heavy rain flooded county roads overnight, closing three highways and delaying schools, with water expected to recede by afternoon.",
+      "prediction": "Heavy rain flooded county roads overnight, closing three highways and delaying schools, with water expected to recede by afternoon.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 34,
+      "output_tokens": 19,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-05",
+      "domain": "summarization",
+      "input": "The museum's new exhibition features photographs from the last century of city life, including markets, parades, and family portraits. It runs through winter and admission is free on Sundays.",
+      "reference": "The museum exhibition shows a century of city life photographs, runs through winter, and is free on Sundays.",
+      "prediction": "The museum exhibition shows a century city life photographs, runs through winter, is free on Sundays.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9412,
+        "tfidf_cosine": 0.8955,
+        "judge_score": 0.9147,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 34,
+      "output_tokens": 16,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-06",
+      "domain": "summarization",
+      "input": "Farmers in the region switched to drought resistant seeds after two dry years. Yields recovered this season, but water reserves remain below average and irrigation costs keep rising.",
+      "reference": "Farmers switched to drought resistant seeds after two dry years; yields recovered but water reserves stay below average.",
+      "prediction": "Farmers switched to drought resistant seeds after two dry years; yields recovered but water reserves stay below average.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 33,
+      "output_tokens": 18,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-07",
+      "domain": "summarization",
+      "input": "The airline will add direct flights between the two cities starting in June, with three departures weekly. Tickets go on sale Friday and introductory fares are discounted for the first month.",
+      "reference": "The airline adds direct flights between the two cities in June, three weekly, with discounted introductory fares.",
+      "prediction": "The airline adds direct flights between two cities in June, three weekly, discounted introductory fares.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9375,
+        "tfidf_cosine": 0.9243,
+        "judge_score": 0.9219,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 36,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-08",
+      "domain": "summarization",
+      "input": "A study of remote workers found that flexible schedules increased job satisfaction but made mentoring junior staff harder. Companies responded with structured pairing programs and weekly team days.",
+      "reference": "Flexible schedules raised remote worker satisfaction but hurt mentoring, prompting structured pairing and weekly team days.",
+      "prediction": "Flexible schedules raised remote worker satisfaction hurt mentoring, prompting structured pairing and weekly team days.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9677,
+        "tfidf_cosine": 0.94,
+        "judge_score": 0.952,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 33,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-09",
+      "domain": "summarization",
+      "input": "The town restored its historic theater after a five year fundraising campaign. The reopening season includes plays, concerts, and film screenings, and local schools get free matinee tickets.",
+      "reference": "The town restored its historic theater after five years of fundraising, reopening with plays, concerts, and films.",
+      "prediction": "The town restored its historic theater after five years of fundraising, reopening with plays, concerts, and films.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 33,
+      "output_tokens": 17,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "summ-10",
+      "domain": "summarization",
+      "input": "Engineers tested a bridge sensor system that detects cracks early using vibration data. In trials it flagged damage months before visual inspection, potentially cutting maintenance costs.",
+      "reference": "Bridge sensors using vibration data detected cracks months before visual inspection in trials, potentially cutting maintenance costs.",
+      "prediction": "Bridge sensors using vibration data detected cracks months before visual inspection in trials, potentially cutting maintenance costs.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 31,
+      "output_tokens": 17,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-01",
+      "domain": "support_qa",
+      "input": "How do I reset my password?",
+      "reference": "Go to Settings, choose Security, select Reset password, and follow the email link to set a new password.",
+      "prediction": "Go to Settings, choose Security, select Reset password, and follow the email link set a new password.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9714,
+        "tfidf_cosine": 0.9782,
+        "judge_score": 0.9684,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 14,
+      "output_tokens": 17,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-02",
+      "domain": "support_qa",
+      "input": "What is your refund policy?",
+      "reference": "Refunds are available within 30 days of purchase for unused items, credited to the original payment method.",
+      "prediction": "Refunds are available within 30 days purchase for unused items, credited to original payment method.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9375,
+        "tfidf_cosine": 0.8897,
+        "judge_score": 0.9097,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.02,
+      "input_tokens": 13,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-03",
+      "domain": "support_qa",
+      "input": "How long does shipping take?",
+      "reference": "Standard shipping takes 3 to 5 business days, and express shipping takes 1 to 2 business days.",
+      "prediction": "Standard shipping takes 3 to 5 business days, and express shipping takes 1 2 business days.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9697,
+        "tfidf_cosine": 0.9821,
+        "judge_score": 0.9683,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 13,
+      "output_tokens": 16,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-04",
+      "domain": "support_qa",
+      "input": "Can I change my delivery address?",
+      "reference": "You can change the delivery address from your orders page any time before the order ships.",
+      "prediction": "You can change the delivery address your orders page any time before order ships.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9333,
+        "tfidf_cosine": 0.9203,
+        "judge_score": 0.9171,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 14,
+      "output_tokens": 14,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-05",
+      "domain": "support_qa",
+      "input": "How do I cancel my subscription?",
+      "reference": "Open Billing, select your plan, choose Cancel subscription, and confirm; access continues until the period ends.",
+      "prediction": "Open Billing, select your plan, choose Cancel subscription, and confirm; access continues until period ends.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9677,
+        "tfidf_cosine": 0.94,
+        "judge_score": 0.952,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 14,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-06",
+      "domain": "support_qa",
+      "input": "Where is my invoice?",
+      "reference": "Invoices are under Billing, then Invoices, where you can download a PDF copy for any payment.",
+      "prediction": "Invoices are under Billing, then Invoices, where you can download a PDF copy any payment.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9677,
+        "tfidf_cosine": 0.9465,
+        "judge_score": 0.9543,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 12,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-07",
+      "domain": "support_qa",
+      "input": "How do I enable two factor authentication?",
+      "reference": "In Settings under Security, enable two factor authentication and scan the QR code with your authenticator app.",
+      "prediction": "In Settings under Security, enable two factor authentication and scan the QR code your authenticator app.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9697,
+        "tfidf_cosine": 0.9435,
+        "judge_score": 0.9548,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 15,
+      "output_tokens": 16,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-08",
+      "domain": "support_qa",
+      "input": "What payment methods do you accept?",
+      "reference": "We accept major credit cards, debit cards, and bank transfers in supported countries.",
+      "prediction": "We accept major credit cards, debit cards, and bank transfers in supported countries.",
+      "scores": {
+        "exact_match": 1.0,
+        "token_f1": 1.0,
+        "tfidf_cosine": 1.0,
+        "judge_score": 1.0,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 14,
+      "output_tokens": 13,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-09",
+      "domain": "support_qa",
+      "input": "How do I contact support?",
+      "reference": "You can contact support from the Help page by chat or email, with responses within one business day.",
+      "prediction": "You can contact support from the page by chat or email, with responses within one business day.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9714,
+        "tfidf_cosine": 0.9465,
+        "judge_score": 0.9573,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 13,
+      "output_tokens": 17,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-10",
+      "domain": "support_qa",
+      "input": "Can I export my data?",
+      "reference": "Yes, export your data from Settings under Privacy, and we will email you a downloadable archive.",
+      "prediction": "Yes, export your data from Settings under Privacy, and we will email you downloadable archive.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9677,
+        "tfidf_cosine": 0.94,
+        "judge_score": 0.952,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 13,
+      "output_tokens": 15,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-11",
+      "domain": "support_qa",
+      "input": "Why was my card declined?",
+      "reference": "Cards are usually declined for insufficient funds, an expired card, or a bank security block; try another method or contact your bank.",
+      "prediction": "Cards are usually declined for insufficient funds, an expired card, or a bank security block; try another method or contact bank.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9767,
+        "tfidf_cosine": 0.9627,
+        "judge_score": 0.9674,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 13,
+      "output_tokens": 21,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    },
+    {
+      "id": "support-12",
+      "domain": "support_qa",
+      "input": "How do I upgrade my plan?",
+      "reference": "Go to Billing, choose Upgrade, select the new plan, and the price difference is prorated immediately.",
+      "prediction": "Go to Billing, choose Upgrade, select new plan, and the price difference prorated immediately.",
+      "scores": {
+        "exact_match": 0.0,
+        "token_f1": 0.9333,
+        "tfidf_cosine": 0.9203,
+        "judge_score": 0.9171,
+        "judge_verdict": "pass"
+      },
+      "guardrails": {
+        "injection": {
+          "flagged": false,
+          "patterns": []
+        },
+        "pii": {
+          "flagged": false,
+          "entities": {}
+        },
+        "toxicity": {
+          "flagged": false,
+          "terms": []
+        },
+        "schema": {
+          "flagged": false,
+          "errors": []
+        },
+        "any_flagged": false
+      },
+      "latency_ms": 2.01,
+      "input_tokens": 14,
+      "output_tokens": 14,
+      "estimated_cost_usd": 0.0,
+      "failure_class": "pass"
+    }
+  ],
+  "config_hash": "442fb0bcd79e"
+}

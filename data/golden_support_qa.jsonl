@@ -1,0 +1,12 @@
+{"id": "support-01", "domain": "support_qa", "input": "How do I reset my password?", "reference": "Go to Settings, choose Security, select Reset password, and follow the email link to set a new password."}
+{"id": "support-02", "domain": "support_qa", "input": "What is your refund policy?", "reference": "Refunds are available within 30 days of purchase for unused items, credited to the original payment method."}
+{"id": "support-03", "domain": "support_qa", "input": "How long does shipping take?", "reference": "Standard shipping takes 3 to 5 business days, and express shipping takes 1 to 2 business days."}
+{"id": "support-04", "domain": "support_qa", "input": "Can I change my delivery address?", "reference": "You can change the delivery address from your orders page any time before the order ships."}
+{"id": "support-05", "domain": "support_qa", "input": "How do I cancel my subscription?", "reference": "Open Billing, select your plan, choose Cancel subscription, and confirm; access continues until the period ends."}
+{"id": "support-06", "domain": "support_qa", "input": "Where is my invoice?", "reference": "Invoices are under Billing, then Invoices, where you can download a PDF copy for any payment."}
+{"id": "support-07", "domain": "support_qa", "input": "How do I enable two factor authentication?", "reference": "In Settings under Security, enable two factor authentication and scan the QR code with your authenticator app."}
+{"id": "support-08", "domain": "support_qa", "input": "What payment methods do you accept?", "reference": "We accept major credit cards, debit cards, and bank transfers in supported countries."}
+{"id": "support-09", "domain": "support_qa", "input": "How do I contact support?", "reference": "You can contact support from the Help page by chat or email, with responses within one business day."}
+{"id": "support-10", "domain": "support_qa", "input": "Can I export my data?", "reference": "Yes, export your data from Settings under Privacy, and we will email you a downloadable archive."}
+{"id": "support-11", "domain": "support_qa", "input": "Why was my card declined?", "reference": "Cards are usually declined for insufficient funds, an expired card, or a bank security block; try another method or contact your bank."}
+{"id": "support-12", "domain": "support_qa", "input": "How do I upgrade my plan?", "reference": "Go to Billing, choose Upgrade, select the new plan, and the price difference is prorated immediately."}

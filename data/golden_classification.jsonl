@@ -1,0 +1,16 @@
+{"id": "cls-01", "domain": "classification", "input": "I was charged twice for my subscription this month", "reference": "billing"}
+{"id": "cls-02", "domain": "classification", "input": "The app crashes when I open the settings page", "reference": "technical"}
+{"id": "cls-03", "domain": "classification", "input": "Please update the email address on my account", "reference": "account"}
+{"id": "cls-04", "domain": "classification", "input": "My package has not arrived after two weeks", "reference": "shipping"}
+{"id": "cls-05", "domain": "classification", "input": "Can I get a refund for the annual plan", "reference": "billing"}
+{"id": "cls-06", "domain": "classification", "input": "Login fails with a server error every time", "reference": "technical"}
+{"id": "cls-07", "domain": "classification", "input": "I forgot my username and cannot sign in", "reference": "account"}
+{"id": "cls-08", "domain": "classification", "input": "The tracking number shows delivered but nothing came", "reference": "shipping"}
+{"id": "cls-09", "domain": "classification", "input": "Why did my invoice increase this month", "reference": "billing"}
+{"id": "cls-10", "domain": "classification", "input": "The export button does nothing when clicked", "reference": "technical"}
+{"id": "cls-11", "domain": "classification", "input": "Delete my account and all personal data", "reference": "account"}
+{"id": "cls-12", "domain": "classification", "input": "Change the delivery address for order nine", "reference": "shipping"}
+{"id": "cls-13", "domain": "classification", "input": "My discount code was not applied at checkout", "reference": "billing"}
+{"id": "cls-14", "domain": "classification", "input": "Video playback buffers constantly on wifi", "reference": "technical"}
+{"id": "cls-15", "domain": "classification", "input": "Add a second user to our team workspace", "reference": "account"}
+{"id": "cls-16", "domain": "classification", "input": "The box arrived damaged and items are missing", "reference": "shipping"}
